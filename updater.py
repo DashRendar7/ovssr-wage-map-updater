@@ -144,7 +144,7 @@ def check(rows, prev_status, selftest=False, workers=4):
             return item, None, str(e)
         return item, text, None
 
-    results, mismatches, changes, flagged, errors = [], [], [], [], []
+    results, mismatches, changes, flagged, errors, unread = [], [], [], [], [], []
     with ThreadPoolExecutor(max_workers=workers) as ex:
         for item, text, err in ex.map(work, todo):
             wd, ref, rev, idx = item
@@ -161,6 +161,9 @@ def check(rows, prev_status, selftest=False, workers=4):
                         rows[i]['flag_kind'] = 'reread'
                         flagged.append({'state': rows[i]['state'], 'county': rows[i]['county'], 'type': rows[i]['type'], 'wd': ref, 'mod': rev, 'why': 'could not be fetched'})
                 continue
+            odd = readers.unrecognised(text)
+            if odd:
+                unread.append({'wd': ref, 'rev': rev, 'codes': odd[:20]})
             groups = {}
             for i in idx:  # one group per county: some classes have a different rate for each group of counties
                 groups.setdefault((rows[i]['rate_id'], rows[i]['classification'], rows[i]['county']), []).append(i)
@@ -220,7 +223,8 @@ def check(rows, prev_status, selftest=False, workers=4):
         status['selftest'] = {'when': now(), 'seconds': secs, 'determinations': len(todo), 'rows_tested': tested,
                               'rows_matching': tested - bad_rows - sum(len(by_wd[e['wd']]) for e in errors if e['wd'] in by_wd),
                               'mismatches': mismatches[:300], 'mismatch_count': len(mismatches), 'errors': errors[:50],
-                              'county_issues': county_issues[:100], 'gone': gone, 'changed_since_baseline': drift}
+                              'county_issues': county_issues[:100], 'gone': gone, 'changed_since_baseline': drift,
+                              'unrecognised_codes': unread[:100]}
         log('selftest done', secs, 's;', len(mismatches), 'mismatches;', len(errors), 'errors;', len(county_issues), 'county issues')
         return None, status
     all_changes = (status.get('changes') or []) + changes
@@ -228,7 +232,8 @@ def check(rows, prev_status, selftest=False, workers=4):
                    'determinations_watched': len(by_wd), 'determinations_reread': len(todo) - len(errors),
                    'determinations_new_mod': new_mods, 'errors': errors[:50],
                    'changes': all_changes[-500:], 'flagged': [f for f in flagged][:1000], 'flagged_count': len(flagged),
-                   'county_issues': county_issues[:100]})
+                   'county_issues': county_issues[:100],
+                   'unrecognised_codes': unread[:100], 'unrecognised_count': len(unread)})
     if changes:
         status['last_change'] = now()
     log('check done', secs, 's;', len(todo), 're-read;', len(changes), 'changed rows;', len(flagged), 'flagged;', len(errors), 'errors')

@@ -1,7 +1,7 @@
 """Writes the files the OVSSR dashboard reads from the OVSSRDBRates Hugging Face Space.
 
 The dashboard reads Hugging Face files through a connector that returns at most 80,000 bytes per
-read, so the 3,168 county rates are split into parts well under that size. dash/status.json lists
+read, so the county rates are split into parts well under that size. dash/status.json lists
 the parts with their row counts and carries the checker's health, so the dashboard can confirm it
 received every row. Run after update.py; reads data/rows.json and data/status.json, writes dash/.
 """

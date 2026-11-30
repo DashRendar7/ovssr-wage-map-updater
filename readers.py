@@ -2,11 +2,13 @@
 the Laborer rate a map row was built from.
 
 Reader A walks the rate block line by line. Reader B runs one regular expression over the whole
-block. They share nothing but the final selection rule, so a change is published only when two
-different ways of reading the same text give the same numbers."""
+block. They share the step that splits a determination into rate blocks (blocks, CODE_RE) and the
+final selection rule, so a change is published only when two different ways of reading the same
+block give the same numbers. Because the block splitter is shared, unrecognised() lists any line
+that looks like a rate code but is not matched by CODE_RE, and the updater flags it."""
 import re
 
-CODE_RE = re.compile(r'^\s*((?:[A-Z]{4}\d{4}-\d{3})|(?:SU[A-Z]{2}\d{4}-\d{3})|(?:UAVG-[A-Z]{2}-\d{4}))\s+(\d{2}/\d{2}/\d{4})\s*$')
+CODE_RE = re.compile(r'^\s*((?:[A-Z]{4}\d{4}-\d{3})|(?:SU[A-Z]{2}\d{4}-\d{3})|(?:UAVG-?[A-Z]{2}-?\d{4}))\s+(\d{2}/\d{2}/\d{4})\s*$')
 SEP_RE = re.compile(r'^\s*-{8,}\s*$')
 HEAD_RE = re.compile(r'^\s*Rates\s+Fringes\s*$', re.I)
 GROUP1_RE = re.compile(r'^LABORERS?\s*:?\s*GROUP\s*(?:1|I|ONE)\b')
@@ -46,6 +48,15 @@ def modification(text):
         elif mods or line.strip():
             break
     return max(mods) if mods else (None, None)
+
+
+CODE_LIKE = re.compile(r'^\s*([A-Z]{2,}[A-Z0-9-]*\d[A-Z0-9-]*)\s+(\d{2}/\d{2}/\d{4})\s*$')
+
+
+def unrecognised(text):
+    """Lines that look like a rate code with a date but are not matched by CODE_RE. Both readers
+    would skip such a block, so the updater reports them instead of staying silent."""
+    return sorted({m.group(1) for l in (text or '').split('\n') for m in [CODE_LIKE.match(l)] if m and not CODE_RE.match(l)})
 
 
 def blocks(text):
