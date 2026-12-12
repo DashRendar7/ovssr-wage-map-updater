@@ -1,6 +1,6 @@
 {
  "baseline": "2026-11-16",
- "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/48784580724",
+ "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/48973481079",
  "selftest": {
   "when": "2026-11-30T19:00:12+00:00",
   "seconds": 32,
@@ -15,8 +15,8 @@
   "changed_since_baseline": [],
   "unrecognised_codes": []
  },
- "last_check": "2026-12-11T12:41:27+00:00",
- "last_check_seconds": 48,
+ "last_check": "2026-12-12T12:21:23+00:00",
+ "last_check_seconds": 55,
  "last_check_ok": true,
  "determinations_watched": 1165,
  "determinations_reread": 1165,
@@ -61,6 +61,466 @@
     "rate_effective": "2026-05-27",
     "rate_id": "LABO0639-002"
    }
+  },
+  {
+   "when": "2026-12-12T12:21:14+00:00",
+   "state": "OH",
+   "county": "Lorain",
+   "type": "Building",
+   "wd": "OH20260087",
+   "mod": 2,
+   "old": {
+    "base": 34.17,
+    "fringe": 13.95,
+    "rate_effective": "2024-05-01",
+    "rate_id": "LABO0758-002"
+   },
+   "new": {
+    "base": 37.78,
+    "fringe": 16.95,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0758-002"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:15+00:00",
+   "state": "OH",
+   "county": "Trumbull",
+   "type": "Building",
+   "wd": "OH20260101",
+   "mod": 2,
+   "old": {
+    "base": 31.64,
+    "fringe": 13.17,
+    "rate_effective": "2024-06-01",
+    "rate_id": "LABO0935-002"
+   },
+   "new": {
+    "base": 33.14,
+    "fringe": 15.95,
+    "rate_effective": "2026-05-31",
+    "rate_id": "LABO0935-002"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:16+00:00",
+   "state": "OH",
+   "county": "Wyandot",
+   "type": "Building",
+   "wd": "OH20260063",
+   "mod": 2,
+   "old": {
+    "base": 30.5,
+    "fringe": 13.6,
+    "rate_effective": "2024-05-01",
+    "rate_id": "LABO0574-003"
+   },
+   "new": {
+    "base": 32.6,
+    "fringe": 14.4,
+    "rate_effective": "2026-05-19",
+    "rate_id": "LABO0574-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:18+00:00",
+   "state": "TN",
+   "county": "Anderson",
+   "type": "Heavy",
+   "wd": "TN20260141",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:18+00:00",
+   "state": "TN",
+   "county": "Blount",
+   "type": "Heavy",
+   "wd": "TN20260141",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:18+00:00",
+   "state": "TN",
+   "county": "Loudon",
+   "type": "Heavy",
+   "wd": "TN20260141",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:20+00:00",
+   "state": "TN",
+   "county": "Bradley",
+   "type": "Heavy",
+   "wd": "TN20260125",
+   "mod": 2,
+   "old": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:20+00:00",
+   "state": "TN",
+   "county": "Chester",
+   "type": "Heavy",
+   "wd": "TN20260126",
+   "mod": 3,
+   "old": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:20+00:00",
+   "state": "TN",
+   "county": "Fayette",
+   "type": "Heavy",
+   "wd": "TN20260127",
+   "mod": 3,
+   "old": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:21+00:00",
+   "state": "TN",
+   "county": "Grainger",
+   "type": "Heavy",
+   "wd": "TN20260144",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:21+00:00",
+   "state": "TN",
+   "county": "Hamblen",
+   "type": "Heavy",
+   "wd": "TN20260144",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:21+00:00",
+   "state": "TN",
+   "county": "Jefferson",
+   "type": "Heavy",
+   "wd": "TN20260144",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:21+00:00",
+   "state": "TN",
+   "county": "Hamilton",
+   "type": "Heavy",
+   "wd": "TN20260145",
+   "mod": 2,
+   "old": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:21+00:00",
+   "state": "TN",
+   "county": "Sequatchie",
+   "type": "Heavy",
+   "wd": "TN20260145",
+   "mod": 2,
+   "old": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:21+00:00",
+   "state": "TN",
+   "county": "Hawkins",
+   "type": "Heavy",
+   "wd": "TN20260128",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:22+00:00",
+   "state": "TN",
+   "county": "Knox",
+   "type": "Heavy",
+   "wd": "TN20260129",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:22+00:00",
+   "state": "TN",
+   "county": "Madison",
+   "type": "Heavy",
+   "wd": "TN20260130",
+   "mod": 3,
+   "old": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:22+00:00",
+   "state": "TN",
+   "county": "Marion",
+   "type": "Heavy",
+   "wd": "TN20260131",
+   "mod": 2,
+   "old": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:22+00:00",
+   "state": "TN",
+   "county": "Polk",
+   "type": "Heavy",
+   "wd": "TN20260133",
+   "mod": 2,
+   "old": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:23+00:00",
+   "state": "TN",
+   "county": "Shelby",
+   "type": "Heavy",
+   "wd": "TN20260134",
+   "mod": 3,
+   "old": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:23+00:00",
+   "state": "TN",
+   "county": "Sullivan",
+   "type": "Heavy",
+   "wd": "TN20260136",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:23+00:00",
+   "state": "TN",
+   "county": "Tipton",
+   "type": "Heavy",
+   "wd": "TN20260138",
+   "mod": 3,
+   "old": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2026-12-12T12:21:23+00:00",
+   "state": "TN",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "TN20260140",
+   "mod": 2,
+   "old": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   }
   }
  ],
  "flagged": [
@@ -86,8 +546,8 @@
   "SC": 66,
   "LA": 53
  },
- "determinations_new_mod": 222,
+ "determinations_new_mod": 153,
  "unrecognised_codes": [],
  "unrecognised_count": 0,
- "last_change": "2026-12-11T12:41:27+00:00"
+ "last_change": "2026-12-12T12:21:23+00:00"
 }
