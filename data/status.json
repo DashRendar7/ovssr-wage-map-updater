@@ -1,6 +1,6 @@
 {
  "baseline": "2026-11-16",
- "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/49291771689",
+ "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/49543451123",
  "selftest": {
   "when": "2026-11-30T19:00:12+00:00",
   "seconds": 32,
@@ -15,8 +15,8 @@
   "changed_since_baseline": [],
   "unrecognised_codes": []
  },
- "last_check": "2026-12-14T12:59:59+00:00",
- "last_check_seconds": 45,
+ "last_check": "2026-12-15T12:48:30+00:00",
+ "last_check_seconds": 56,
  "last_check_ok": true,
  "determinations_watched": 1165,
  "determinations_reread": 1165,
