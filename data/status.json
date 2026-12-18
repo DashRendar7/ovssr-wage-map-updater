@@ -1,6 +1,6 @@
 {
  "baseline": "2026-11-16",
- "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/50046391414",
+ "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/50342065784",
  "selftest": {
   "when": "2026-11-30T19:00:12+00:00",
   "seconds": 32,
@@ -15,8 +15,8 @@
   "changed_since_baseline": [],
   "unrecognised_codes": []
  },
- "last_check": "2026-12-17T11:52:59+00:00",
- "last_check_seconds": 45,
+ "last_check": "2026-12-18T16:48:43+00:00",
+ "last_check_seconds": 33,
  "last_check_ok": true,
  "determinations_watched": 1165,
  "determinations_reread": 1165,
@@ -531,9 +531,1417 @@
    "wd": "FL20260032",
    "mod": 2,
    "why": "class not found in SUFL2009-071"
+  },
+  {
+   "state": "OH",
+   "county": "Adams",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Adams",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Allen",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Allen",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ashland",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ashland",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ashtabula",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ashtabula",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Athens",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Athens",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Auglaize",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Auglaize",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Belmont",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Belmont",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Brown",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Brown",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Butler",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Butler",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Carroll",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Carroll",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Champaign",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Champaign",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Clark",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Clark",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Clermont",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Clermont",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Clinton",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Clinton",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Columbiana",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Columbiana",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Coshocton",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Coshocton",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Crawford",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Crawford",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Cuyahoga",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Cuyahoga",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Darke",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Darke",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Defiance",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Defiance",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Delaware",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Delaware",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Erie",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Erie",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Fairfield",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Fairfield",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Fayette",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Fayette",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Franklin",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Franklin",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Fulton",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Fulton",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Gallia",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Gallia",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Geauga",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Geauga",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Greene",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Greene",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Guernsey",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Guernsey",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hamilton",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hamilton",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hancock",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hancock",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hardin",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hardin",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Harrison",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Harrison",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Henry",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Henry",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Highland",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Highland",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hocking",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Hocking",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Holmes",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Holmes",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Huron",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Huron",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Jackson",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Jackson",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Jefferson",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Jefferson",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Knox",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Knox",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lake",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lake",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lawrence",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lawrence",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Licking",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Licking",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Logan",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Logan",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lorain",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lorain",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lucas",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Lucas",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Madison",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Madison",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Mahoning",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Mahoning",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Marion",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Marion",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Medina",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Medina",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Meigs",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Meigs",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Mercer",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Mercer",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Miami",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Miami",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Monroe",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Monroe",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Montgomery",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Montgomery",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Morgan",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Morgan",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Morrow",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Morrow",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Muskingum",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Muskingum",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Noble",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Noble",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ottawa",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ottawa",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Paulding",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Paulding",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Perry",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Perry",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Pickaway",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Pickaway",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Pike",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Pike",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Portage",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Portage",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Preble",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Preble",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Putnam",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Putnam",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Richland",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Richland",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ross",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Ross",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Sandusky",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Sandusky",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Scioto",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Scioto",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Seneca",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Seneca",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Shelby",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Shelby",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Stark",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Stark",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Summit",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Summit",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Trumbull",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Trumbull",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Tuscarawas",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Tuscarawas",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Union",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Van Wert",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Van Wert",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Vinton",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Vinton",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Warren",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Warren",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Washington",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Washington",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Wayne",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Wayne",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Williams",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Williams",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Wood",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Wood",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Wyandot",
+   "type": "Heavy",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Wyandot",
+   "type": "Highway",
+   "wd": "OH20260001",
+   "mod": 8,
+   "why": "class not found in LABO0265-008"
   }
  ],
- "flagged_count": 1,
+ "flagged_count": 177,
  "county_issues": [],
  "active_counts": {
   "OH": 105,
@@ -546,7 +1954,7 @@
   "SC": 66,
   "LA": 53
  },
- "determinations_new_mod": 1,
+ "determinations_new_mod": 352,
  "unrecognised_codes": [],
  "unrecognised_count": 0,
  "last_change": "2026-12-12T12:21:23+00:00"
