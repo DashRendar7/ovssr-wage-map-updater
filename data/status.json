@@ -1,6 +1,6 @@
 {
  "baseline": "2026-11-16",
- "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/53020032079",
+ "last_run_url": "https://github.com/DashRendar7/ovssr-wage-map-updater/actions/runs/53183624069",
  "selftest": {
   "when": "2026-11-30T19:00:12+00:00",
   "seconds": 32,
@@ -15,12 +15,208 @@
   "changed_since_baseline": [],
   "unrecognised_codes": []
  },
- "last_check": "2026-12-31T18:50:20+00:00",
- "last_check_seconds": 44,
- "last_check_ok": true,
+ "last_check": "2027-01-01T18:53:51+00:00",
+ "last_check_seconds": 54,
+ "last_check_ok": false,
  "determinations_watched": 1165,
- "determinations_reread": 1165,
- "errors": [],
+ "determinations_reread": 1126,
+ "errors": [
+  {
+   "wd": "GA20260166",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260166 modification 5 (2026-12-17) when GA20260166 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260312",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260312 modification 4 (2026-12-17) when GA20260312 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260084",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260084 modification 4 (2026-12-17) when GA20260084 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260313",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260313 modification 5 (2026-12-17) when GA20260313 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260302",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260302 modification 5 (2026-12-17) when GA20260302 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260085",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260085 modification 4 (2026-12-17) when GA20260085 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260314",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260314 modification 5 (2026-12-17) when GA20260314 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260086",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260086 modification 4 (2026-12-17) when GA20260086 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260315",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260315 modification 5 (2026-12-17) when GA20260315 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260316",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260316 modification 4 (2026-12-17) when GA20260316 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260317",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260317 modification 5 (2026-12-17) when GA20260317 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260318",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260318 modification 5 (2026-12-17) when GA20260318 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260319",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260319 modification 4 (2026-12-17) when GA20260319 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260088",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260088 modification 4 (2026-12-17) when GA20260088 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260320",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260320 modification 4 (2026-12-17) when GA20260320 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260321",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260321 modification 5 (2026-12-17) when GA20260321 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260303",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260303 modification 5 (2026-12-17) when GA20260303 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260304",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260304 modification 5 (2026-12-17) when GA20260304 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260106",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260106 modification 5 (2026-12-17) when GA20260106 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260305",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260305 modification 5 (2026-12-17) when GA20260305 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260089",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260089 modification 4 (2026-12-17) when GA20260089 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260090",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260090 modification 4 (2026-12-17) when GA20260090 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260306",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260306 modification 4 (2026-12-17) when GA20260306 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260307",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260307 modification 5 (2026-12-17) when GA20260307 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260308",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260308 modification 5 (2026-12-17) when GA20260308 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260309",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260309 modification 5 (2026-12-17) when GA20260309 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260322",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260322 modification 4 (2026-12-17) when GA20260322 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260095",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260095 modification 4 (2026-12-17) when GA20260095 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260323",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260323 modification 5 (2026-12-17) when GA20260323 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260324",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260324 modification 4 (2026-12-17) when GA20260324 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260310",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260310 modification 4 (2026-12-17) when GA20260310 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260098",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260098 modification 4 (2026-12-17) when GA20260098 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260099",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260099 modification 5 (2026-12-17) when GA20260099 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260311",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260311 modification 5 (2026-12-17) when GA20260311 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260100",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260100 modification 5 (2026-12-17) when GA20260100 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260101",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260101 modification 4 (2026-12-17) when GA20260101 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260102",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260102 modification 4 (2026-12-17) when GA20260102 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260103",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260103 modification 4 (2026-12-17) when GA20260103 modification 0 was requested"
+  },
+  {
+   "wd": "GA20260108",
+   "rev": 0,
+   "error": "SAM.gov returned GA20260108 modification 4 (2026-12-17) when GA20260108 modification 0 was requested"
+  }
+ ],
  "changes": [
   {
    "when": "2026-12-11T12:41:16+00:00",
@@ -521,23 +717,3631 @@
     "rate_effective": "2026-04-30",
     "rate_id": "LABO0818-003"
    }
+  },
+  {
+   "when": "2027-01-01T18:53:49+00:00",
+   "state": "TN",
+   "county": "Anderson",
+   "type": "Heavy",
+   "wd": "TN20260141",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:49+00:00",
+   "state": "TN",
+   "county": "Blount",
+   "type": "Heavy",
+   "wd": "TN20260141",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:49+00:00",
+   "state": "TN",
+   "county": "Loudon",
+   "type": "Heavy",
+   "wd": "TN20260141",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Bradley",
+   "type": "Heavy",
+   "wd": "TN20260125",
+   "mod": 0,
+   "old": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Chester",
+   "type": "Heavy",
+   "wd": "TN20260126",
+   "mod": 0,
+   "old": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Fayette",
+   "type": "Heavy",
+   "wd": "TN20260127",
+   "mod": 0,
+   "old": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Grainger",
+   "type": "Heavy",
+   "wd": "TN20260144",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Hamblen",
+   "type": "Heavy",
+   "wd": "TN20260144",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Jefferson",
+   "type": "Heavy",
+   "wd": "TN20260144",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Hamilton",
+   "type": "Heavy",
+   "wd": "TN20260145",
+   "mod": 0,
+   "old": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:50+00:00",
+   "state": "TN",
+   "county": "Sequatchie",
+   "type": "Heavy",
+   "wd": "TN20260145",
+   "mod": 0,
+   "old": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Hawkins",
+   "type": "Heavy",
+   "wd": "TN20260128",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Knox",
+   "type": "Heavy",
+   "wd": "TN20260129",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Madison",
+   "type": "Heavy",
+   "wd": "TN20260130",
+   "mod": 0,
+   "old": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Marion",
+   "type": "Heavy",
+   "wd": "TN20260131",
+   "mod": 0,
+   "old": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Polk",
+   "type": "Heavy",
+   "wd": "TN20260133",
+   "mod": 0,
+   "old": {
+    "base": 25.75,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0846-001"
+   },
+   "new": {
+    "base": 15.36,
+    "fringe": 5.97,
+    "rate_effective": "2018-05-01",
+    "rate_id": "LABO0846-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Shelby",
+   "type": "Heavy",
+   "wd": "TN20260134",
+   "mod": 0,
+   "old": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Sullivan",
+   "type": "Heavy",
+   "wd": "TN20260136",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Tipton",
+   "type": "Heavy",
+   "wd": "TN20260138",
+   "mod": 0,
+   "old": {
+    "base": 23.3,
+    "fringe": 10.84,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0386-001"
+   },
+   "new": {
+    "base": 18.47,
+    "fringe": 6.65,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0386-001"
+   }
+  },
+  {
+   "when": "2027-01-01T18:53:51+00:00",
+   "state": "TN",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "TN20260140",
+   "mod": 0,
+   "old": {
+    "base": 24.38,
+    "fringe": 5.6,
+    "rate_effective": "2026-04-30",
+    "rate_id": "LABO0818-003"
+   },
+   "new": {
+    "base": 19.77,
+    "fringe": 6.53,
+    "rate_effective": "2017-05-01",
+    "rate_id": "LABO0818-003"
+   }
   }
  ],
  "flagged": [
   {
    "state": "FL",
-   "county": "Columbia",
+   "county": "Broward",
    "type": "Residential",
-   "wd": "FL20260032",
-   "mod": 2,
-   "why": "class not found in SUFL2009-071"
+   "wd": "FL20260056",
+   "mod": 0,
+   "why": "class not found in LABO1652-002"
+  },
+  {
+   "state": "GA",
+   "county": "Appling",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Atkinson",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Bacon",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Berrien",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Calhoun",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Clay",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Clinch",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Coffee",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Colquitt",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Cook",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Grady",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Irwin",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Jeff Davis",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Miller",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Mitchell",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Pierce",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Randolph",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Seminole",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Thomas",
+   "type": "Building",
+   "wd": "GA20260166",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Baker",
+   "type": "Building",
+   "wd": "GA20260312",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Dougherty",
+   "type": "Building",
+   "wd": "GA20260312",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Lee",
+   "type": "Building",
+   "wd": "GA20260312",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Terrell",
+   "type": "Building",
+   "wd": "GA20260312",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Worth",
+   "type": "Building",
+   "wd": "GA20260312",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Baldwin",
+   "type": "Building",
+   "wd": "GA20260084",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Banks",
+   "type": "Heavy",
+   "wd": "GA20260062",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Habersham",
+   "type": "Heavy",
+   "wd": "GA20260062",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Barrow",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Butts",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Carroll",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Cherokee",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Coweta",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Dawson",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Douglas",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Fayette",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Forsyth",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Haralson",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Heard",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Henry",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Jasper",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Lamar",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Meriwether",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Morgan",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Newton",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Paulding",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Pickens",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Pike",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Rockdale",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Spalding",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Walton",
+   "type": "Building",
+   "wd": "GA20260313",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Bartow",
+   "type": "Building",
+   "wd": "GA20260302",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Ben Hill",
+   "type": "Building",
+   "wd": "GA20260085",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Bibb",
+   "type": "Building",
+   "wd": "GA20260314",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Crawford",
+   "type": "Building",
+   "wd": "GA20260314",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Jones",
+   "type": "Building",
+   "wd": "GA20260314",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Monroe",
+   "type": "Building",
+   "wd": "GA20260314",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Twiggs",
+   "type": "Building",
+   "wd": "GA20260314",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Bleckley",
+   "type": "Building",
+   "wd": "GA20260086",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Brantley",
+   "type": "Building",
+   "wd": "GA20260315",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Glynn",
+   "type": "Building",
+   "wd": "GA20260315",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "McIntosh",
+   "type": "Building",
+   "wd": "GA20260315",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Brooks",
+   "type": "Building",
+   "wd": "GA20260316",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Echols",
+   "type": "Building",
+   "wd": "GA20260316",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Lanier",
+   "type": "Building",
+   "wd": "GA20260316",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Lowndes",
+   "type": "Building",
+   "wd": "GA20260316",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Bryan",
+   "type": "Building",
+   "wd": "GA20260317",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Chatham",
+   "type": "Building",
+   "wd": "GA20260317",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Effingham",
+   "type": "Building",
+   "wd": "GA20260317",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Bulloch",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Candler",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Emanuel",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Evans",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Glascock",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Hancock",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Jefferson",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Jenkins",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Johnson",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Montgomery",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Screven",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Taliaferro",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Tattnall",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Toombs",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Treutlen",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Warren",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Washington",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Wheeler",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Wilkes",
+   "type": "Heavy",
+   "wd": "GA20260063",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Burke",
+   "type": "Building",
+   "wd": "GA20260318",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Columbia",
+   "type": "Building",
+   "wd": "GA20260318",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Lincoln",
+   "type": "Building",
+   "wd": "GA20260318",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "McDuffie",
+   "type": "Building",
+   "wd": "GA20260318",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Catoosa",
+   "type": "Building",
+   "wd": "GA20260319",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Dade",
+   "type": "Building",
+   "wd": "GA20260319",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Walker",
+   "type": "Building",
+   "wd": "GA20260319",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Charlton",
+   "type": "Building",
+   "wd": "GA20260088",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Chattahoochee",
+   "type": "Building",
+   "wd": "GA20260320",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Harris",
+   "type": "Building",
+   "wd": "GA20260320",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Marion",
+   "type": "Building",
+   "wd": "GA20260320",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Chattooga",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Elbert",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Fannin",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Franklin",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Gilmer",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Gordon",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Greene",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Hart",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Jackson",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Lumpkin",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Polk",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Stephens",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Towns",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "White",
+   "type": "Heavy",
+   "wd": "GA20260064",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Clarke",
+   "type": "Building",
+   "wd": "GA20260321",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Madison",
+   "type": "Building",
+   "wd": "GA20260321",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Oconee",
+   "type": "Building",
+   "wd": "GA20260321",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Oglethorpe",
+   "type": "Building",
+   "wd": "GA20260321",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Clayton",
+   "type": "Building",
+   "wd": "GA20260303",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Cobb",
+   "type": "Building",
+   "wd": "GA20260304",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Crisp",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Dodge",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Dooly",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Macon",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Schley",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Stewart",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Sumter",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Taylor",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Upson",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Webster",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Wilcox",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Wilkinson",
+   "type": "Building",
+   "wd": "GA20260106",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "DeKalb",
+   "type": "Building",
+   "wd": "GA20260305",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Decatur",
+   "type": "Building",
+   "wd": "GA20260089",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Early",
+   "type": "Building",
+   "wd": "GA20260090",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Floyd",
+   "type": "Building",
+   "wd": "GA20260306",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Fulton",
+   "type": "Building",
+   "wd": "GA20260307",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Gwinnett",
+   "type": "Building",
+   "wd": "GA20260308",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Hall",
+   "type": "Building",
+   "wd": "GA20260309",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Houston",
+   "type": "Building",
+   "wd": "GA20260322",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Peach",
+   "type": "Building",
+   "wd": "GA20260322",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Pulaski",
+   "type": "Building",
+   "wd": "GA20260322",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Laurens",
+   "type": "Building",
+   "wd": "GA20260095",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Liberty",
+   "type": "Building",
+   "wd": "GA20260323",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Long",
+   "type": "Building",
+   "wd": "GA20260323",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Murray",
+   "type": "Building",
+   "wd": "GA20260324",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Whitfield",
+   "type": "Building",
+   "wd": "GA20260324",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Muscogee",
+   "type": "Building",
+   "wd": "GA20260310",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Putnam",
+   "type": "Building",
+   "wd": "GA20260098",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Quitman",
+   "type": "Building",
+   "wd": "GA20260099",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Rabun",
+   "type": "Heavy",
+   "wd": "GA20260058",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "GA",
+   "county": "Richmond",
+   "type": "Building",
+   "wd": "GA20260311",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Talbot",
+   "type": "Building",
+   "wd": "GA20260100",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Telfair",
+   "type": "Building",
+   "wd": "GA20260101",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Tift",
+   "type": "Building",
+   "wd": "GA20260102",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Troup",
+   "type": "Building",
+   "wd": "GA20260103",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Turner",
+   "type": "Building",
+   "wd": "GA20260108",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Ware",
+   "type": "Building",
+   "wd": "GA20260108",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Wayne",
+   "type": "Building",
+   "wd": "GA20260108",
+   "mod": 0,
+   "why": "could not be fetched"
+  },
+  {
+   "state": "GA",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "GA20260059",
+   "mod": 0,
+   "why": "fringe is not a plain amount (0.0)"
+  },
+  {
+   "state": "KY",
+   "county": "Allen",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Ballard",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Butler",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Caldwell",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Calloway",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Carlisle",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Christian",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Crittenden",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0561-001"
+  },
+  {
+   "state": "KY",
+   "county": "Daviess",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Edmonson",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Fulton",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Graves",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Hancock",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Henderson",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0561-001"
+  },
+  {
+   "state": "KY",
+   "county": "Hickman",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Hopkins",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Livingston",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Logan",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Lyon",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "Marshall",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "McCracken",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-005"
+  },
+  {
+   "state": "KY",
+   "county": "McLean",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Muhlenberg",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Ohio",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Simpson",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Todd",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Trigg",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Union",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0561-001"
+  },
+  {
+   "state": "KY",
+   "county": "Warren",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0189-006"
+  },
+  {
+   "state": "KY",
+   "county": "Webster",
+   "type": "Highway",
+   "wd": "KY20260040",
+   "mod": 0,
+   "why": "class not found in LABO0561-001"
+  },
+  {
+   "state": "KY",
+   "county": "Anderson",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Bath",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Boyle",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Carroll",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Estill",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Fleming",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Garrard",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Lewis",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Lincoln",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Madison",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Mason",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Menifee",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Mercer",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Montgomery",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Nicholas",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Powell",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Robertson",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Rockcastle",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Rowan",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Washington",
+   "type": "Heavy",
+   "wd": "KY20260059",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Anderson",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Bath",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Bourbon",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Boyd",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Boyle",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Bracken",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Breckinridge",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-009"
+  },
+  {
+   "state": "KY",
+   "county": "Bullitt",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Carroll",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Carter",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Clark",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Elliott",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Fayette",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Fleming",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Franklin",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Gallatin",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Grant",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Grayson",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-009"
+  },
+  {
+   "state": "KY",
+   "county": "Greenup",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Hardin",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Harrison",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Henry",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Jefferson",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Jessamine",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Larue",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Lewis",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Madison",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Marion",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Mason",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Meade",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Mercer",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Montgomery",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Nelson",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Nicholas",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Oldham",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Owen",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Robertson",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Rowan",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Scott",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Shelby",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Spencer",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Trimble",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Washington",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-008"
+  },
+  {
+   "state": "KY",
+   "county": "Woodford",
+   "type": "Highway",
+   "wd": "KY20260038",
+   "mod": 0,
+   "why": "class not found in LABO0189-003"
+  },
+  {
+   "state": "KY",
+   "county": "Ballard",
+   "type": "Heavy",
+   "wd": "KY20260045",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Pendleton",
+   "type": "Highway",
+   "wd": "KY20260039",
+   "mod": 0,
+   "why": "class not found in LABO0189-004"
+  },
+  {
+   "state": "KY",
+   "county": "Bracken",
+   "type": "Heavy",
+   "wd": "KY20260063",
+   "mod": 0,
+   "why": "class not found in LABO0189-017"
+  },
+  {
+   "state": "KY",
+   "county": "Breckinridge",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Caldwell",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Carlisle",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Crittenden",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Fulton",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Grayson",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Hickman",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Hopkins",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Livingston",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Muhlenberg",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Ohio",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Todd",
+   "type": "Heavy",
+   "wd": "KY20260061",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Bullitt",
+   "type": "Building",
+   "wd": "KY20260087",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Calloway",
+   "type": "Heavy",
+   "wd": "KY20260046",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Daviess",
+   "type": "Heavy",
+   "wd": "KY20260067",
+   "mod": 0,
+   "why": "class not found in LABO1392-002"
+  },
+  {
+   "state": "KY",
+   "county": "Graves",
+   "type": "Heavy",
+   "wd": "KY20260048",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Hancock",
+   "type": "Heavy",
+   "wd": "KY20260069",
+   "mod": 0,
+   "why": "class not found in LABO1392-002"
+  },
+  {
+   "state": "KY",
+   "county": "Harrison",
+   "type": "Heavy",
+   "wd": "KY20260049",
+   "mod": 0,
+   "why": "class not found in LABO0189-010"
+  },
+  {
+   "state": "KY",
+   "county": "Henderson",
+   "type": "Heavy",
+   "wd": "KY20260071",
+   "mod": 0,
+   "why": "class not found in LABO0561-013"
+  },
+  {
+   "state": "KY",
+   "county": "Henry",
+   "type": "Building",
+   "wd": "KY20260104",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Oldham",
+   "type": "Building",
+   "wd": "KY20260104",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Jefferson",
+   "type": "Building",
+   "wd": "KY20260093",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Lyon",
+   "type": "Heavy",
+   "wd": "KY20260051",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "Marshall",
+   "type": "Heavy",
+   "wd": "KY20260052",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "McCracken",
+   "type": "Heavy",
+   "wd": "KY20260053",
+   "mod": 0,
+   "why": "class not found in LABO1214-001"
+  },
+  {
+   "state": "KY",
+   "county": "McLean",
+   "type": "Heavy",
+   "wd": "KY20260074",
+   "mod": 0,
+   "why": "class not found in LABO1392-002"
+  },
+  {
+   "state": "KY",
+   "county": "Owen",
+   "type": "Heavy",
+   "wd": "KY20260055",
+   "mod": 0,
+   "why": "class not found in LABO0189-015"
+  },
+  {
+   "state": "KY",
+   "county": "Pulaski",
+   "type": "Building",
+   "wd": "KY20260034",
+   "mod": 0,
+   "why": "class not found in LABO0576-014"
+  },
+  {
+   "state": "KY",
+   "county": "Shelby",
+   "type": "Building",
+   "wd": "KY20260106",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Spencer",
+   "type": "Building",
+   "wd": "KY20260106",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Trimble",
+   "type": "Building",
+   "wd": "KY20260106",
+   "mod": 0,
+   "why": "class not found in LABO0576-016"
+  },
+  {
+   "state": "KY",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "KY20260057",
+   "mod": 0,
+   "why": "class not found in LABO0561-011"
+  },
+  {
+   "state": "KY",
+   "county": "Webster",
+   "type": "Heavy",
+   "wd": "KY20260080",
+   "mod": 0,
+   "why": "class not found in LABO0561-013"
+  },
+  {
+   "state": "LA",
+   "county": "Acadia",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Ascension",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Bossier",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Caddo",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Calcasieu",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "East Baton Rouge",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Lafayette",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Lafourche",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Livingston",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Ouachita",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Rapides",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "St. Landry",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "St. Martin",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Terrebonne",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Webster",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "West Baton Rouge",
+   "type": "Heavy",
+   "wd": "LA20260002",
+   "mod": 0,
+   "why": "class not found in SULA2004-006"
+  },
+  {
+   "state": "LA",
+   "county": "Acadia",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Allen",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Assumption",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Avoyelles",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Beauregard",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Evangeline",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Iberia",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Jefferson Davis",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "St. James",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "St. Landry",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "St. Mary",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Tangipahoa",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Vermilion",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Vernon",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Washington",
+   "type": "Highway",
+   "wd": "LA20260014",
+   "mod": 0,
+   "why": "class not found in SULA2011-006"
+  },
+  {
+   "state": "LA",
+   "county": "Allen",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Assumption",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Avoyelles",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Beauregard",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Bienville",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Caldwell",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Cameron",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Catahoula",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Claiborne",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Concordia",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "De Soto",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "East Carroll",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "East Feliciana",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Evangeline",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Franklin",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Grant",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Iberia",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Iberville",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Jackson",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Jefferson Davis",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "LaSalle",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Lincoln",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Madison",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Morehouse",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Natchitoches",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Pointe Coupee",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Red River",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Richland",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Sabine",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "St. Helena",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "St. Mary",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Tangipahoa",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Tensas",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Vermilion",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Vernon",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Washington",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "West Carroll",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "West Feliciana",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Winn",
+   "type": "Heavy",
+   "wd": "LA20260004",
+   "mod": 0,
+   "why": "class not found in SULA2004-008"
+  },
+  {
+   "state": "LA",
+   "county": "Ascension",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "Calcasieu",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-003"
+  },
+  {
+   "state": "LA",
+   "county": "Cameron",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-003"
+  },
+  {
+   "state": "LA",
+   "county": "East Baton Rouge",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "East Feliciana",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "Grant",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-010"
+  },
+  {
+   "state": "LA",
+   "county": "Iberville",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "Lafayette",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-010"
+  },
+  {
+   "state": "LA",
+   "county": "Livingston",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "Pointe Coupee",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "Rapides",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-010"
+  },
+  {
+   "state": "LA",
+   "county": "St. Helena",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "St. Martin",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "West Baton Rouge",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "West Feliciana",
+   "type": "Highway",
+   "wd": "LA20260013",
+   "mod": 0,
+   "why": "class not found in LABO0099-013"
+  },
+  {
+   "state": "LA",
+   "county": "Bienville",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Caldwell",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Catahoula",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Claiborne",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Concordia",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "East Carroll",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Franklin",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Jackson",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "LaSalle",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Lincoln",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Madison",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Morehouse",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Natchitoches",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Red River",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Richland",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Sabine",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Tensas",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Webster",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "West Carroll",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Winn",
+   "type": "Highway",
+   "wd": "LA20260015",
+   "mod": 0,
+   "why": "class not found in SULA2011-007"
+  },
+  {
+   "state": "LA",
+   "county": "Jefferson",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in LABO0099-001"
+  },
+  {
+   "state": "LA",
+   "county": "Orleans",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in LABO0099-001"
+  },
+  {
+   "state": "LA",
+   "county": "Plaquemines",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in LABO0099-002"
+  },
+  {
+   "state": "LA",
+   "county": "St. Bernard",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in LABO0099-001"
+  },
+  {
+   "state": "LA",
+   "county": "St. Charles",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in LABO0099-002"
+  },
+  {
+   "state": "LA",
+   "county": "St. John the Baptist",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in LABO0099-002"
+  },
+  {
+   "state": "LA",
+   "county": "St. Tammany",
+   "type": "Highway",
+   "wd": "LA20260011",
+   "mod": 0,
+   "why": "class not found in SULA2011-003"
   },
   {
    "state": "OH",
    "county": "Adams",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -545,7 +4349,7 @@
    "county": "Adams",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -553,7 +4357,7 @@
    "county": "Allen",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -561,7 +4365,7 @@
    "county": "Allen",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -569,7 +4373,7 @@
    "county": "Ashland",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -577,7 +4381,7 @@
    "county": "Ashland",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -585,7 +4389,7 @@
    "county": "Ashtabula",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -593,7 +4397,7 @@
    "county": "Ashtabula",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -601,7 +4405,7 @@
    "county": "Athens",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -609,7 +4413,7 @@
    "county": "Athens",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -617,7 +4421,7 @@
    "county": "Auglaize",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -625,7 +4429,7 @@
    "county": "Auglaize",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -633,7 +4437,7 @@
    "county": "Belmont",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -641,7 +4445,7 @@
    "county": "Belmont",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -649,7 +4453,7 @@
    "county": "Brown",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -657,7 +4461,7 @@
    "county": "Brown",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -665,7 +4469,7 @@
    "county": "Butler",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -673,7 +4477,7 @@
    "county": "Butler",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -681,7 +4485,7 @@
    "county": "Carroll",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -689,7 +4493,7 @@
    "county": "Carroll",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -697,7 +4501,7 @@
    "county": "Champaign",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -705,7 +4509,7 @@
    "county": "Champaign",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -713,7 +4517,7 @@
    "county": "Clark",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -721,7 +4525,7 @@
    "county": "Clark",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -729,7 +4533,7 @@
    "county": "Clermont",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -737,7 +4541,7 @@
    "county": "Clermont",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -745,7 +4549,7 @@
    "county": "Clinton",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -753,7 +4557,7 @@
    "county": "Clinton",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -761,7 +4565,7 @@
    "county": "Columbiana",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -769,7 +4573,7 @@
    "county": "Columbiana",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -777,7 +4581,7 @@
    "county": "Coshocton",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -785,7 +4589,7 @@
    "county": "Coshocton",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -793,7 +4597,7 @@
    "county": "Crawford",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -801,7 +4605,7 @@
    "county": "Crawford",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -809,7 +4613,7 @@
    "county": "Cuyahoga",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -817,7 +4621,7 @@
    "county": "Cuyahoga",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -825,7 +4629,7 @@
    "county": "Darke",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -833,7 +4637,7 @@
    "county": "Darke",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -841,7 +4645,7 @@
    "county": "Defiance",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -849,7 +4653,7 @@
    "county": "Defiance",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -857,7 +4661,7 @@
    "county": "Delaware",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -865,7 +4669,7 @@
    "county": "Delaware",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -873,7 +4677,7 @@
    "county": "Erie",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -881,7 +4685,7 @@
    "county": "Erie",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -889,7 +4693,7 @@
    "county": "Fairfield",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -897,7 +4701,7 @@
    "county": "Fairfield",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -905,7 +4709,7 @@
    "county": "Fayette",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -913,7 +4717,7 @@
    "county": "Fayette",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -921,7 +4725,7 @@
    "county": "Franklin",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -929,7 +4733,7 @@
    "county": "Franklin",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -937,7 +4741,7 @@
    "county": "Fulton",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -945,7 +4749,7 @@
    "county": "Fulton",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -953,7 +4757,7 @@
    "county": "Gallia",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -961,7 +4765,7 @@
    "county": "Gallia",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -969,7 +4773,7 @@
    "county": "Geauga",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -977,7 +4781,7 @@
    "county": "Geauga",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -985,7 +4789,7 @@
    "county": "Greene",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -993,7 +4797,7 @@
    "county": "Greene",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1001,7 +4805,7 @@
    "county": "Guernsey",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1009,7 +4813,7 @@
    "county": "Guernsey",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1017,7 +4821,7 @@
    "county": "Hamilton",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1025,7 +4829,7 @@
    "county": "Hamilton",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1033,7 +4837,7 @@
    "county": "Hancock",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1041,7 +4845,7 @@
    "county": "Hancock",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1049,7 +4853,7 @@
    "county": "Hardin",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1057,7 +4861,7 @@
    "county": "Hardin",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1065,7 +4869,7 @@
    "county": "Harrison",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1073,7 +4877,7 @@
    "county": "Harrison",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1081,7 +4885,7 @@
    "county": "Henry",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1089,7 +4893,7 @@
    "county": "Henry",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1097,7 +4901,7 @@
    "county": "Highland",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1105,7 +4909,7 @@
    "county": "Highland",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1113,7 +4917,7 @@
    "county": "Hocking",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1121,7 +4925,7 @@
    "county": "Hocking",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1129,7 +4933,7 @@
    "county": "Holmes",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1137,7 +4941,7 @@
    "county": "Holmes",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1145,7 +4949,7 @@
    "county": "Huron",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1153,7 +4957,7 @@
    "county": "Huron",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1161,7 +4965,7 @@
    "county": "Jackson",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1169,7 +4973,7 @@
    "county": "Jackson",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1177,7 +4981,7 @@
    "county": "Jefferson",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1185,7 +4989,7 @@
    "county": "Jefferson",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1193,7 +4997,7 @@
    "county": "Knox",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1201,7 +5005,7 @@
    "county": "Knox",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1209,7 +5013,7 @@
    "county": "Lake",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1217,7 +5021,7 @@
    "county": "Lake",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1225,7 +5029,7 @@
    "county": "Lawrence",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1233,7 +5037,7 @@
    "county": "Lawrence",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1241,7 +5045,7 @@
    "county": "Licking",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1249,7 +5053,7 @@
    "county": "Licking",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1257,7 +5061,7 @@
    "county": "Logan",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1265,7 +5069,7 @@
    "county": "Logan",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1273,7 +5077,7 @@
    "county": "Lorain",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1281,7 +5085,7 @@
    "county": "Lorain",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1289,7 +5093,7 @@
    "county": "Lucas",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1297,7 +5101,7 @@
    "county": "Lucas",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1305,7 +5109,7 @@
    "county": "Madison",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1313,7 +5117,7 @@
    "county": "Madison",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1321,7 +5125,7 @@
    "county": "Mahoning",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1329,7 +5133,7 @@
    "county": "Mahoning",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1337,7 +5141,7 @@
    "county": "Marion",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1345,7 +5149,7 @@
    "county": "Marion",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1353,7 +5157,7 @@
    "county": "Medina",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1361,7 +5165,7 @@
    "county": "Medina",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1369,7 +5173,7 @@
    "county": "Meigs",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1377,7 +5181,7 @@
    "county": "Meigs",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1385,7 +5189,7 @@
    "county": "Mercer",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1393,7 +5197,7 @@
    "county": "Mercer",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1401,7 +5205,7 @@
    "county": "Miami",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1409,7 +5213,7 @@
    "county": "Miami",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1417,7 +5221,7 @@
    "county": "Monroe",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1425,7 +5229,7 @@
    "county": "Monroe",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1433,7 +5237,7 @@
    "county": "Montgomery",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1441,7 +5245,7 @@
    "county": "Montgomery",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1449,7 +5253,7 @@
    "county": "Morgan",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1457,7 +5261,7 @@
    "county": "Morgan",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1465,7 +5269,7 @@
    "county": "Morrow",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1473,7 +5277,7 @@
    "county": "Morrow",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1481,7 +5285,7 @@
    "county": "Muskingum",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1489,7 +5293,7 @@
    "county": "Muskingum",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1497,7 +5301,7 @@
    "county": "Noble",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1505,7 +5309,7 @@
    "county": "Noble",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1513,7 +5317,7 @@
    "county": "Ottawa",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1521,7 +5325,7 @@
    "county": "Ottawa",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1529,7 +5333,7 @@
    "county": "Paulding",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1537,7 +5341,7 @@
    "county": "Paulding",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1545,7 +5349,7 @@
    "county": "Perry",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1553,7 +5357,7 @@
    "county": "Perry",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1561,7 +5365,7 @@
    "county": "Pickaway",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1569,7 +5373,7 @@
    "county": "Pickaway",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1577,7 +5381,7 @@
    "county": "Pike",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1585,7 +5389,7 @@
    "county": "Pike",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1593,7 +5397,7 @@
    "county": "Portage",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1601,7 +5405,7 @@
    "county": "Portage",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1609,7 +5413,7 @@
    "county": "Preble",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1617,7 +5421,7 @@
    "county": "Preble",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1625,7 +5429,7 @@
    "county": "Putnam",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1633,7 +5437,7 @@
    "county": "Putnam",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1641,7 +5445,7 @@
    "county": "Richland",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1649,7 +5453,7 @@
    "county": "Richland",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1657,7 +5461,7 @@
    "county": "Ross",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1665,7 +5469,7 @@
    "county": "Ross",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1673,7 +5477,7 @@
    "county": "Sandusky",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1681,7 +5485,7 @@
    "county": "Sandusky",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1689,7 +5493,7 @@
    "county": "Scioto",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1697,7 +5501,7 @@
    "county": "Scioto",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1705,7 +5509,7 @@
    "county": "Seneca",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1713,7 +5517,7 @@
    "county": "Seneca",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1721,7 +5525,7 @@
    "county": "Shelby",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1729,7 +5533,7 @@
    "county": "Shelby",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1737,7 +5541,7 @@
    "county": "Stark",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1745,7 +5549,7 @@
    "county": "Stark",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1753,7 +5557,7 @@
    "county": "Summit",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1761,7 +5565,7 @@
    "county": "Summit",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1769,7 +5573,7 @@
    "county": "Trumbull",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1777,7 +5581,7 @@
    "county": "Trumbull",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1785,7 +5589,7 @@
    "county": "Tuscarawas",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1793,7 +5597,7 @@
    "county": "Tuscarawas",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1801,7 +5605,7 @@
    "county": "Union",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1809,7 +5613,7 @@
    "county": "Union",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1817,7 +5621,7 @@
    "county": "Van Wert",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1825,7 +5629,7 @@
    "county": "Van Wert",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1833,7 +5637,7 @@
    "county": "Vinton",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1841,7 +5645,7 @@
    "county": "Vinton",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1849,7 +5653,7 @@
    "county": "Warren",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1857,7 +5661,7 @@
    "county": "Warren",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1865,7 +5669,7 @@
    "county": "Washington",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1873,7 +5677,7 @@
    "county": "Washington",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1881,7 +5685,7 @@
    "county": "Wayne",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1889,7 +5693,7 @@
    "county": "Wayne",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1897,7 +5701,7 @@
    "county": "Williams",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1905,7 +5709,7 @@
    "county": "Williams",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1913,7 +5717,7 @@
    "county": "Wood",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1921,7 +5725,7 @@
    "county": "Wood",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1929,7 +5733,7 @@
    "county": "Wyandot",
    "type": "Heavy",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
   },
   {
@@ -1937,11 +5741,1859 @@
    "county": "Wyandot",
    "type": "Highway",
    "wd": "OH20260001",
-   "mod": 8,
+   "mod": 0,
    "why": "class not found in LABO0265-008"
+  },
+  {
+   "state": "OH",
+   "county": "Allen",
+   "type": "Building",
+   "wd": "OH20260068",
+   "mod": 0,
+   "why": "class not found in LABO0329-002"
+  },
+  {
+   "state": "OH",
+   "county": "Ashtabula",
+   "type": "Building",
+   "wd": "OH20260032",
+   "mod": 0,
+   "why": "class not found in LABO0245-001"
+  },
+  {
+   "state": "OH",
+   "county": "Athens",
+   "type": "Building",
+   "wd": "OH20260033",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Belmont",
+   "type": "Building",
+   "wd": "OH20260069",
+   "mod": 0,
+   "why": "class not found in LABO1149-002"
+  },
+  {
+   "state": "OH",
+   "county": "Brown",
+   "type": "Building",
+   "wd": "OH20260070",
+   "mod": 0,
+   "why": "class not found in LABO0265-017"
+  },
+  {
+   "state": "OH",
+   "county": "Butler",
+   "type": "Building",
+   "wd": "OH20260071",
+   "mod": 0,
+   "why": "class not found in LABO0534-002"
+  },
+  {
+   "state": "OH",
+   "county": "Carroll",
+   "type": "Building",
+   "wd": "OH20260106",
+   "mod": 0,
+   "why": "class not found in LABO1015-006"
+  },
+  {
+   "state": "OH",
+   "county": "Stark",
+   "type": "Building",
+   "wd": "OH20260106",
+   "mod": 0,
+   "why": "class not found in LABO1015-006"
+  },
+  {
+   "state": "OH",
+   "county": "Clark",
+   "type": "Building",
+   "wd": "OH20260072",
+   "mod": 0,
+   "why": "class not found in LABO1410-004"
+  },
+  {
+   "state": "OH",
+   "county": "Clermont",
+   "type": "Building",
+   "wd": "OH20260073",
+   "mod": 0,
+   "why": "class not found in LABO0265-017"
+  },
+  {
+   "state": "OH",
+   "county": "Clinton",
+   "type": "Building",
+   "wd": "OH20260064",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Highland",
+   "type": "Building",
+   "wd": "OH20260064",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Hocking",
+   "type": "Building",
+   "wd": "OH20260064",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Jackson",
+   "type": "Building",
+   "wd": "OH20260064",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Columbiana",
+   "type": "Building",
+   "wd": "OH20260036",
+   "mod": 0,
+   "why": "rate block UAVGOH0014 not found"
+  },
+  {
+   "state": "OH",
+   "county": "Crawford",
+   "type": "Building",
+   "wd": "OH20260037",
+   "mod": 0,
+   "why": "class not found in LABO1216-002"
+  },
+  {
+   "state": "OH",
+   "county": "Cuyahoga",
+   "type": "Building",
+   "wd": "OH20260074",
+   "mod": 0,
+   "why": "class not found in LABO0310-002"
+  },
+  {
+   "state": "OH",
+   "county": "Defiance",
+   "type": "Building",
+   "wd": "OH20260039",
+   "mod": 0,
+   "why": "class not found in LABO0500-005"
+  },
+  {
+   "state": "OH",
+   "county": "Erie",
+   "type": "Building",
+   "wd": "OH20260076",
+   "mod": 0,
+   "why": "class not found in LABO0500-006"
+  },
+  {
+   "state": "OH",
+   "county": "Fulton",
+   "type": "Building",
+   "wd": "OH20260079",
+   "mod": 0,
+   "why": "class not found in LABO0500-005"
+  },
+  {
+   "state": "OH",
+   "county": "Gallia",
+   "type": "Building",
+   "wd": "OH20260041",
+   "mod": 0,
+   "why": "class not found in LABO0083-007"
+  },
+  {
+   "state": "OH",
+   "county": "Greene",
+   "type": "Building",
+   "wd": "OH20260081",
+   "mod": 0,
+   "why": "class not found in LABO1410-004"
+  },
+  {
+   "state": "OH",
+   "county": "Hamilton",
+   "type": "Building",
+   "wd": "OH20260082",
+   "mod": 0,
+   "why": "class not found in LABO0265-017"
+  },
+  {
+   "state": "OH",
+   "county": "Jefferson",
+   "type": "Building",
+   "wd": "OH20260083",
+   "mod": 0,
+   "why": "class not found in LABO0809-002"
+  },
+  {
+   "state": "OH",
+   "county": "Knox",
+   "type": "Building",
+   "wd": "OH20260045",
+   "mod": 0,
+   "why": "class not found in LABO1216-003"
+  },
+  {
+   "state": "OH",
+   "county": "Lake",
+   "type": "Building",
+   "wd": "OH20260084",
+   "mod": 0,
+   "why": "class not found in LABO0310-002"
+  },
+  {
+   "state": "OH",
+   "county": "Lawrence",
+   "type": "Building",
+   "wd": "OH20260085",
+   "mod": 0,
+   "why": "class not found in LABO0083-006"
+  },
+  {
+   "state": "OH",
+   "county": "Lorain",
+   "type": "Building",
+   "wd": "OH20260087",
+   "mod": 0,
+   "why": "class not found in LABO0758-002"
+  },
+  {
+   "state": "OH",
+   "county": "Lucas",
+   "type": "Building",
+   "wd": "OH20260088",
+   "mod": 0,
+   "why": "class not found in LABO0500-005"
+  },
+  {
+   "state": "OH",
+   "county": "Mahoning",
+   "type": "Building",
+   "wd": "OH20260090",
+   "mod": 0,
+   "why": "class not found in LABO0125-002"
+  },
+  {
+   "state": "OH",
+   "county": "Medina",
+   "type": "Building",
+   "wd": "OH20260091",
+   "mod": 0,
+   "why": "class not found in LABO0894-005"
+  },
+  {
+   "state": "OH",
+   "county": "Monroe",
+   "type": "Building",
+   "wd": "OH20260049",
+   "mod": 0,
+   "why": "class not found in LABO0639-002"
+  },
+  {
+   "state": "OH",
+   "county": "Muskingum",
+   "type": "Building",
+   "wd": "OH20260050",
+   "mod": 0,
+   "why": "class not found in LABO0530-002"
+  },
+  {
+   "state": "OH",
+   "county": "Ottawa",
+   "type": "Building",
+   "wd": "OH20260095",
+   "mod": 0,
+   "why": "class not found in LABO0500-005"
+  },
+  {
+   "state": "OH",
+   "county": "Pike",
+   "type": "Building",
+   "wd": "OH20260051",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Portage",
+   "type": "Building",
+   "wd": "OH20260097",
+   "mod": 0,
+   "why": "class not found in LABO0894-006"
+  },
+  {
+   "state": "OH",
+   "county": "Richland",
+   "type": "Building",
+   "wd": "OH20260099",
+   "mod": 0,
+   "why": "class not found in LABO1216-003"
+  },
+  {
+   "state": "OH",
+   "county": "Ross",
+   "type": "Building",
+   "wd": "OH20260053",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Sandusky",
+   "type": "Building",
+   "wd": "OH20260054",
+   "mod": 0,
+   "why": "class not found in LABO0500-005"
+  },
+  {
+   "state": "OH",
+   "county": "Scioto",
+   "type": "Building",
+   "wd": "OH20260055",
+   "mod": 0,
+   "why": "class not found in LABO0083-003"
+  },
+  {
+   "state": "OH",
+   "county": "Summit",
+   "type": "Building",
+   "wd": "OH20260100",
+   "mod": 0,
+   "why": "class not found in LABO0894-006"
+  },
+  {
+   "state": "OH",
+   "county": "Trumbull",
+   "type": "Building",
+   "wd": "OH20260101",
+   "mod": 0,
+   "why": "class not found in LABO0935-002"
+  },
+  {
+   "state": "OH",
+   "county": "Tuscarawas",
+   "type": "Building",
+   "wd": "OH20260058",
+   "mod": 0,
+   "why": "class not found in LABO0134-003"
+  },
+  {
+   "state": "OH",
+   "county": "Van Wert",
+   "type": "Building",
+   "wd": "OH20260059",
+   "mod": 0,
+   "why": "class not found in LABO0329-002"
+  },
+  {
+   "state": "OH",
+   "county": "Vinton",
+   "type": "Building",
+   "wd": "OH20260060",
+   "mod": 0,
+   "why": "class not found in LABO0083-005"
+  },
+  {
+   "state": "OH",
+   "county": "Wayne",
+   "type": "Building",
+   "wd": "OH20260061",
+   "mod": 0,
+   "why": "class not found in LABO1015-004"
+  },
+  {
+   "state": "OH",
+   "county": "Wood",
+   "type": "Building",
+   "wd": "OH20260105",
+   "mod": 0,
+   "why": "class not found in LABO0500-005"
+  },
+  {
+   "state": "OH",
+   "county": "Wyandot",
+   "type": "Building",
+   "wd": "OH20260063",
+   "mod": 0,
+   "why": "class not found in LABO0574-003"
+  },
+  {
+   "state": "SC",
+   "county": "Abbeville",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Allendale",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Bamberg",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Barnwell",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Beaufort",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Cherokee",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Chester",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Chesterfield",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Clarendon",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Colleton",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Dillon",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Georgetown",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Greenwood",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Hampton",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Jasper",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Lancaster",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Lee",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Marion",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Marlboro",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "McCormick",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Newberry",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Oconee",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Orangeburg",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Union",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Williamsburg",
+   "type": "Heavy",
+   "wd": "SC20260001",
+   "mod": 0,
+   "why": "rate block SUSC1990-005 not found"
+  },
+  {
+   "state": "SC",
+   "county": "Abbeville",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Cherokee",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Chester",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Chesterfield",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Clarendon",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Dillon",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Greenwood",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Lancaster",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Lee",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Marion",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Marlboro",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "McCormick",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Oconee",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Union",
+   "type": "Highway",
+   "wd": "SC20260039",
+   "mod": 0,
+   "why": "class not found in SUSC2011-037"
+  },
+  {
+   "state": "SC",
+   "county": "Abbeville",
+   "type": "Residential",
+   "wd": "SC20260055",
+   "mod": 0,
+   "why": "class not found in SUSC2017-004"
+  },
+  {
+   "state": "SC",
+   "county": "Greenwood",
+   "type": "Residential",
+   "wd": "SC20260055",
+   "mod": 0,
+   "why": "class not found in SUSC2017-004"
+  },
+  {
+   "state": "SC",
+   "county": "McCormick",
+   "type": "Residential",
+   "wd": "SC20260055",
+   "mod": 0,
+   "why": "class not found in SUSC2017-004"
+  },
+  {
+   "state": "SC",
+   "county": "Newberry",
+   "type": "Residential",
+   "wd": "SC20260055",
+   "mod": 0,
+   "why": "class not found in SUSC2017-004"
+  },
+  {
+   "state": "SC",
+   "county": "Aiken",
+   "type": "Highway",
+   "wd": "SC20260038",
+   "mod": 0,
+   "why": "class not found in SUSC2011-036"
+  },
+  {
+   "state": "SC",
+   "county": "Edgefield",
+   "type": "Highway",
+   "wd": "SC20260038",
+   "mod": 0,
+   "why": "class not found in SUSC2011-036"
+  },
+  {
+   "state": "SC",
+   "county": "Allendale",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Bamberg",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Barnwell",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Beaufort",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Colleton",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Georgetown",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Hampton",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Jasper",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Newberry",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Orangeburg",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Williamsburg",
+   "type": "Highway",
+   "wd": "SC20260040",
+   "mod": 0,
+   "why": "class not found in SUSC2011-038"
+  },
+  {
+   "state": "SC",
+   "county": "Allendale",
+   "type": "Residential",
+   "wd": "SC20260054",
+   "mod": 0,
+   "why": "class not found in SUSC2017-003"
+  },
+  {
+   "state": "SC",
+   "county": "Bamberg",
+   "type": "Residential",
+   "wd": "SC20260054",
+   "mod": 0,
+   "why": "class not found in SUSC2017-003"
+  },
+  {
+   "state": "SC",
+   "county": "Barnwell",
+   "type": "Residential",
+   "wd": "SC20260054",
+   "mod": 0,
+   "why": "class not found in SUSC2017-003"
+  },
+  {
+   "state": "SC",
+   "county": "Orangeburg",
+   "type": "Residential",
+   "wd": "SC20260054",
+   "mod": 0,
+   "why": "class not found in SUSC2017-003"
+  },
+  {
+   "state": "SC",
+   "county": "Anderson",
+   "type": "Highway",
+   "wd": "SC20260037",
+   "mod": 0,
+   "why": "class not found in SUSC2011-035"
+  },
+  {
+   "state": "SC",
+   "county": "Greenville",
+   "type": "Highway",
+   "wd": "SC20260037",
+   "mod": 0,
+   "why": "class not found in SUSC2011-035"
+  },
+  {
+   "state": "SC",
+   "county": "Laurens",
+   "type": "Highway",
+   "wd": "SC20260037",
+   "mod": 0,
+   "why": "class not found in SUSC2011-035"
+  },
+  {
+   "state": "SC",
+   "county": "Pickens",
+   "type": "Highway",
+   "wd": "SC20260037",
+   "mod": 0,
+   "why": "class not found in SUSC2011-035"
+  },
+  {
+   "state": "SC",
+   "county": "Spartanburg",
+   "type": "Highway",
+   "wd": "SC20260037",
+   "mod": 0,
+   "why": "class not found in SUSC2011-035"
+  },
+  {
+   "state": "SC",
+   "county": "York",
+   "type": "Highway",
+   "wd": "SC20260037",
+   "mod": 0,
+   "why": "class not found in SUSC2011-035"
+  },
+  {
+   "state": "SC",
+   "county": "Berkeley",
+   "type": "Highway",
+   "wd": "SC20260034",
+   "mod": 0,
+   "why": "class not found in SUSC2011-032"
+  },
+  {
+   "state": "SC",
+   "county": "Charleston",
+   "type": "Highway",
+   "wd": "SC20260034",
+   "mod": 0,
+   "why": "class not found in SUSC2011-032"
+  },
+  {
+   "state": "SC",
+   "county": "Dorchester",
+   "type": "Highway",
+   "wd": "SC20260034",
+   "mod": 0,
+   "why": "class not found in SUSC2011-032"
+  },
+  {
+   "state": "SC",
+   "county": "Horry",
+   "type": "Highway",
+   "wd": "SC20260034",
+   "mod": 0,
+   "why": "class not found in SUSC2011-032"
+  },
+  {
+   "state": "SC",
+   "county": "Calhoun",
+   "type": "Highway",
+   "wd": "SC20260035",
+   "mod": 0,
+   "why": "class not found in SUSC2011-033"
+  },
+  {
+   "state": "SC",
+   "county": "Fairfield",
+   "type": "Highway",
+   "wd": "SC20260035",
+   "mod": 0,
+   "why": "class not found in SUSC2011-033"
+  },
+  {
+   "state": "SC",
+   "county": "Kershaw",
+   "type": "Highway",
+   "wd": "SC20260035",
+   "mod": 0,
+   "why": "class not found in SUSC2011-033"
+  },
+  {
+   "state": "SC",
+   "county": "Lexington",
+   "type": "Highway",
+   "wd": "SC20260035",
+   "mod": 0,
+   "why": "class not found in SUSC2011-033"
+  },
+  {
+   "state": "SC",
+   "county": "Richland",
+   "type": "Highway",
+   "wd": "SC20260035",
+   "mod": 0,
+   "why": "class not found in SUSC2011-033"
+  },
+  {
+   "state": "SC",
+   "county": "Saluda",
+   "type": "Highway",
+   "wd": "SC20260035",
+   "mod": 0,
+   "why": "class not found in SUSC2011-033"
+  },
+  {
+   "state": "SC",
+   "county": "Chester",
+   "type": "Residential",
+   "wd": "SC20260052",
+   "mod": 0,
+   "why": "class not found in SUSC2017-001"
+  },
+  {
+   "state": "SC",
+   "county": "Chesterfield",
+   "type": "Residential",
+   "wd": "SC20260052",
+   "mod": 0,
+   "why": "class not found in SUSC2017-001"
+  },
+  {
+   "state": "SC",
+   "county": "Lancaster",
+   "type": "Residential",
+   "wd": "SC20260052",
+   "mod": 0,
+   "why": "class not found in SUSC2017-001"
+  },
+  {
+   "state": "SC",
+   "county": "Clarendon",
+   "type": "Residential",
+   "wd": "SC20260053",
+   "mod": 0,
+   "why": "class not found in SUSC2017-002"
+  },
+  {
+   "state": "SC",
+   "county": "Dillon",
+   "type": "Residential",
+   "wd": "SC20260053",
+   "mod": 0,
+   "why": "class not found in SUSC2017-002"
+  },
+  {
+   "state": "SC",
+   "county": "Lee",
+   "type": "Residential",
+   "wd": "SC20260053",
+   "mod": 0,
+   "why": "class not found in SUSC2017-002"
+  },
+  {
+   "state": "SC",
+   "county": "Marion",
+   "type": "Residential",
+   "wd": "SC20260053",
+   "mod": 0,
+   "why": "class not found in SUSC2017-002"
+  },
+  {
+   "state": "SC",
+   "county": "Marlboro",
+   "type": "Residential",
+   "wd": "SC20260053",
+   "mod": 0,
+   "why": "class not found in SUSC2017-002"
+  },
+  {
+   "state": "SC",
+   "county": "Williamsburg",
+   "type": "Residential",
+   "wd": "SC20260053",
+   "mod": 0,
+   "why": "class not found in SUSC2017-002"
+  },
+  {
+   "state": "SC",
+   "county": "Darlington",
+   "type": "Highway",
+   "wd": "SC20260036",
+   "mod": 0,
+   "why": "class not found in SUSC2011-034"
+  },
+  {
+   "state": "SC",
+   "county": "Florence",
+   "type": "Highway",
+   "wd": "SC20260036",
+   "mod": 0,
+   "why": "class not found in SUSC2011-034"
+  },
+  {
+   "state": "SC",
+   "county": "Sumter",
+   "type": "Highway",
+   "wd": "SC20260036",
+   "mod": 0,
+   "why": "class not found in SUSC2011-034"
+  },
+  {
+   "state": "TN",
+   "county": "Anderson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Bedford",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Benton",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Bledsoe",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Blount",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Bradley",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Campbell",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Cannon",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Carroll",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Carter",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Cheatham",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Chester",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Claiborne",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Clay",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Cocke",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Coffee",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Crockett",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Cumberland",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Davidson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "DeKalb",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Decatur",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Dickson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Dyer",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Fayette",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Fentress",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Franklin",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Gibson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Giles",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Grainger",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Greene",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Grundy",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hamblen",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hamilton",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hancock",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hardeman",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hardin",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hawkins",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Haywood",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Henderson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Henry",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Hickman",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Houston",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Humphreys",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Jackson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Jefferson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Johnson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Knox",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Lake",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Lauderdale",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Lawrence",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Lewis",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Lincoln",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Loudon",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Macon",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Madison",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Marion",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Marshall",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Maury",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "McMinn",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "McNairy",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Meigs",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Monroe",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Montgomery",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Moore",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Morgan",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Obion",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Overton",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Perry",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Pickett",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Polk",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Putnam",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Rhea",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Roane",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Robertson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Rutherford",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Scott",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Sequatchie",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Sevier",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Shelby",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Smith",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Stewart",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Sullivan",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Sumner",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Tipton",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Trousdale",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Unicoi",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Union",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Van Buren",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Warren",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Washington",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Wayne",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Weakley",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "White",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Williamson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
+  },
+  {
+   "state": "TN",
+   "county": "Wilson",
+   "type": "Highway",
+   "wd": "TN20260147",
+   "mod": 0,
+   "why": "class not found in SUTN2016-001"
   }
  ],
- "flagged_count": 177,
+ "flagged_count": 809,
  "county_issues": [],
  "active_counts": {
   "OH": 105,
@@ -1954,8 +7606,8 @@
   "SC": 66,
   "LA": 53
  },
- "determinations_new_mod": 2,
+ "determinations_new_mod": 1165,
  "unrecognised_codes": [],
  "unrecognised_count": 0,
- "last_change": "2026-12-12T12:21:23+00:00"
+ "last_change": "2027-01-01T18:53:51+00:00"
 }
